@@ -1,6 +1,6 @@
-# Intro to Algorithms
+## Intro to Algorithms
 
-## What is an Algorithm?
+### What is an Algorithm?
 
 **An algorithm is the steps it takes to solve a problem.** Think of it as a recipe.
 
@@ -9,11 +9,11 @@ You have things that go into the recipe like rice and salt and tomatoes etc. The
 Now the performance of an algorithm is evaluated in terms of its input.
 We evalaluate the time complesity ad the space complexity.
 
-### Time Complexity
+#### Time Complexity
 
 The time it takes for an algorithm to runn as a function of its inputs.
 
-### Space Complexity
+#### Space Complexity
 
 The amount of memory it takes for an algorithm to run as a function of its inputs.
 
@@ -23,14 +23,14 @@ We have:
 **Big θ notation** => Medium case complexity
 **Big Ω notation** => Best case complexity
 
-# Big O notation
+## Big O notation
 
 It describes the complexity of an algorithm using algebraic terms
 
 - It focuses on the big picture
 - It is expressed in terms of its input
 
-# Big O time complexity
+## Big O time complexity
 
 ```js
 function sum(n) {
@@ -49,7 +49,7 @@ time complexity increases as input size icreases. n could be 100 or n could be 1
 Big O focuuses on the biger picture so the 2 is igored because has a much larger impace on the algorithm.
 So this will be expressed as O(n).
 
-# Big O space complexity
+## Big O space complexity
 
 O(1) - constant
 
@@ -68,4 +68,4 @@ O(logn) - Logarithmic reduces by half with input size
 
 ---
 
-## [Math Algorithms](./MathAlgorithms.md)
+ [Math Algorithms](./MathAlgorithms.md)

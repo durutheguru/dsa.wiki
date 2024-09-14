@@ -1,4 +1,4 @@
-# Sorting Algorithms
+##Sorting Algorithms
 
 With sorting algorithms we typically sort by newest item first or items with the most upvotes.
 
@@ -9,7 +9,7 @@ We will look at 4 different algorithms
 - Quick sort
 - Merge sort
 
-## Bubble Sort
+###Bubble Sort
 
 In the real world bubble sort is a poor sorting algorithm. But it is used as a stepping stone to learn other sorting algorithms.
 Compare adjacent elements in the array and swap the positions if they are not in the intended order
@@ -73,20 +73,15 @@ console.log(doWhileBubbleSort([-6, 20, 8, -2, 4]));
 
 The BigO = O(n^2). As input increases, the comparison increases by input size raised to the power of 2.
 
-## Insertion Sort
-
-
+###Insertion Sort
 
 ```js
 function insertionSort(arr) {
-
   for (let i = 0; i < arr.length; i++) {
-
     for (let j = 0; j < i; j++) {
       const NTI = arr[i];
       const sortedIndex = arr[j];
       if (NTI < sortedIndex) {
-
         arr[j] = NTI;
         arr[i] = sortedIndex;
       }
@@ -106,9 +101,8 @@ function insertionSortWhileLoop(arr) {
 
     while (j >= 0 && arr[j] > NTI) {
       arr[j + 1] = arr[j];
-      arr[j] = NTI
+      arr[j] = NTI;
       j = j - 1;
-
     }
   }
 
@@ -120,18 +114,16 @@ console.log(insertionSortWhileLoop(array));
 
 The Big-0 of the insertion sort algorithm is O(n^2) which is a quuadratic time complexity
 
-
-## Quick Sort
+###Quick Sort
 
 ```js
-function quickSort(arr){
-  const pivot = arr[arr.length - 1]
-  console.log(pivot)
-  return arr
+function quickSort(arr) {
+  const pivot = arr[arr.length - 1];
+  console.log(pivot);
+  return arr;
 }
 
-const arr = [-6, 20, 8, -2, 4]
+const arr = [-6, 20, 8, -2, 4];
 
 console.log(quickSort(arr));
-
 ```

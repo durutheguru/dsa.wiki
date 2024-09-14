@@ -1,4 +1,4 @@
-Welcome to the dsa wiki!
+# Welcome to the dsa wiki!
 Curriculum
 
 1. [Algorithms](./Algorithms/Intro.md)
