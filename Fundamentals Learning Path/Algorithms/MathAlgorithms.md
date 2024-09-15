@@ -1,8 +1,8 @@
-##Math Algorithms
+### Math Algorithms
 
 ![BigOHelper](./images/BigONotations.png)
 
-###Fibonacci
+#### Fibonacci
 
 ```js
 function fibonacci(n) {
@@ -18,7 +18,7 @@ function fibonacci(n) {
 
 The time complexity of fibonaci sequence is O(n) which is a linear time complexity
 
-###Factorial
+#### Factorial
 
 ```js
 function factorial(n) {
@@ -31,7 +31,7 @@ function factorial(n) {
 
 Time complexity for finding the factorial of a number is O(n) linear
 
-###IsPrime
+#### IsPrime
 
 ```js
 function isPrime(n) {
@@ -66,7 +66,7 @@ function isPrime(n) {
 The time complexity of the first function is O(n/2) because the function runs about half the times of the input size
 The time complexity of the optimised isPrime function is O(sqrt(n)) because the function runs about as many times as the square root of the input.
 
-###IsPowerOfTwo
+#### IsPowerOfTwo
 
 ```js
 function isPowerOfTwo(n) {
@@ -120,4 +120,4 @@ So in essence the time complexity of isPowerOfTwoBitwise(n) is O(1) which is con
 
 ---
 
-###[Recursion](./Recursion.md)
+#### [Recursion](./Recursion.md)
