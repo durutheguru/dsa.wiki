@@ -377,7 +377,12 @@ We will look at 4 different algorithms
 ## Bubble Sort
 
 In the real world bubble sort is a poor sorting algorithm. But it is used as a stepping stone to learn other sorting algorithms.
-Compare adjacent elements in the array and swap the positions if they are not in the intended order
+Compare adjacent elements in the array and swap the positions if they are not in the intended order. This process is repeated until the list is sorted.
+
+Steps:
+1. Pass through the list: Compare each pair of adjacent elements.
+2. Swap if needed: If the current element is greater than the next, swap them.
+3. Repeat: Continue passes through the list until no swaps are needed.
 
 Problem: Given a array of integers, sort the array. Sorting can be ascending or descending.
 
@@ -438,10 +443,19 @@ console.log(doWhileBubbleSort([-6, 20, 8, -2, 4]));
 
 The BigO = O(n^2). As input increases, the comparison increases by input size raised to the power of 2.
 
+
+
 ## Insertion Sort
 
 Problem: Given a array of integers, sort the array. Sorting can be ascending or descending.
 
+Insertion Sort is a simple, comparison-based sorting algorithm that builds the final sorted array one element at a time. It works similarly to sorting playing cards in your hand.
+
+Steps:
+1. Start with the second element: Assume the first element is already sorted.
+2. Insert each element: Pick the next element and compare it with elements in the sorted portion.
+3. Shift and insert: Shift elements in the sorted portion to the right to make room and insert the current element into its correct position.
+4. Repeat: Continue this process for all elements in the array.
 
 
 ```js
@@ -487,6 +501,18 @@ The Big-0 of the insertion sort algorithm is O(n^2) which is a quuadratic time c
 
 Problem: Given a array of integers, sort the array. Sorting can be ascending or descending.
 
+Quick Sort is an efficient, divide-and-conquer sorting algorithm. It works as follows:
+
+1. Choose a Pivot: Select an element from the array as the pivot. Common strategies include picking the first element, the last element, or the middle element.
+2. Partition the Array: Rearrange the array elements so that all elements less than the pivot are on its left, and all elements greater than the pivot are on its right. The pivot element ends up in its correct position.
+3. Recursively Sort the Subarrays: Recursively apply the same process to the subarrays on the left and right of the pivot.
+
+Steps of Quick Sort:
+1. Choose a pivot element.
+2. Partition the array into two subarrays:
+3. Elements less than the pivot.
+4. Elements greater than the pivot.
+5. Recursively apply the process to the subarrays.
 
 
 ```js
@@ -542,3 +568,13 @@ The θ (average case) time complexity of the quickSort algorithm is O(nlogn). Th
 
 
 ---
+
+## Merge Sort
+
+Problem: Given a array of integers, sort the array. Sorting can be ascending or descending.
+
+const arr = [-6, 20, 8, -2, 4];
+
+
+---
+
