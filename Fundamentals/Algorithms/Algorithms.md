@@ -440,6 +440,10 @@ The BigO = O(n^2). As input increases, the comparison increases by input size ra
 
 ## Insertion Sort
 
+Problem: Given a array of integers, sort the array. Sorting can be ascending or descending.
+
+
+
 ```js
 function insertionSort(arr) {
   for (let i = 0; i < arr.length; i++) {
@@ -480,6 +484,10 @@ console.log(insertionSortWhileLoop(array));
 The Big-0 of the insertion sort algorithm is O(n^2) which is a quuadratic time complexity
 
 ## Quick Sort
+
+Problem: Given a array of integers, sort the array. Sorting can be ascending or descending.
+
+
 
 ```js
 function quickSort(arr) {
