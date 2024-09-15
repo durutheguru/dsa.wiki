@@ -5,6 +5,6 @@ Curriculum
 2. Data Structures
 3. Design Patterns
 4. System Design
-5. infrastructure
+5. Infrastructure
 6. Scripting
 

@@ -484,14 +484,53 @@ The Big-0 of the insertion sort algorithm is O(n^2) which is a quuadratic time c
 ```js
 function quickSort(arr) {
   const pivot = arr[arr.length - 1];
-  console.log(pivot);
-  return arr;
+  const left = [];
+  const right = [];
+ 
+
+  if (arr.length <= 1) {
+    return arr;
+  }
+
+  for (let i = 0; i < arr.length - 1;  i++) {
+    if (arr[i] > pivot) {
+      right.push(arr[i]);
+    } else {
+      left.push(arr[i]);
+    }
+  }
+
+  return [...quickSort(left), pivot, ...quickSort(right)];
+}
+
+function whileQuickSort(arr) {
+  const pivot = arr[arr.length - 1];
+  const left = [];
+  const right = [];
+  let i = 0;
+
+  if (arr.length <= 1) {
+    return arr;
+  }
+
+  while (arr.length - 1 > i) {
+    if (arr[i] > pivot) {
+      right.push(...arr.splice(i, 1));
+    } else {
+      left.push(...arr.splice(i, 1));
+    }
+  }
+
+  return [...quickSort(left), pivot, ...quickSort(right)];
 }
 
 const arr = [-6, 20, 8, -2, 4];
 
 console.log(quickSort(arr));
+console.log(whileQuickSort(arr));
 ```
+The Big O (worst case) time complexity of the quickSort algorithm is O(n^2)
+The θ (average case) time complexity of the quickSort algorithm is O(nlogn). This is because we have a forloop that is O(n) and we are recursively looping over smaller arrays O(logn)
 
 
 ---
